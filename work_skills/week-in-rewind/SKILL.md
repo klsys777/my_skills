@@ -17,7 +17,7 @@ description: Use when the user asks for a weekly work summary, weekly report, we
    - 如果用户明确指定别的范围，以用户指定为准。
 
 2. 收集聊天记录（格式细节见 `references.md`）：
-   - 同时覆盖所有支持的 Agent（当前为 Cursor、Codex、Claude、Trae，来源与格式见 `references.md`），默认跨所有相关项目收集，不只看当前 workspace。
+   - 覆盖所有支持的 Agent（Cursor、Codex、Claude、Trae，来源与格式见 `references.md`），默认跨所有相关项目收集，不只看当前 workspace。
    - 先按本周时间范围定位候选记录，再读取内容确认；优先用消息内时间判断，文件修改时间只能作为候选线索。
    - 只把父级聊天或主会话作为来源；`subagents` 记录可用于理解过程，但不要作为独立来源引用。
    - 会话没有稳定标题时，按 `references.md` 的通用规则生成标题，供粗筛和引用使用。
